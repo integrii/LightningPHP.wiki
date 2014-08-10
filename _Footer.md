@@ -1,0 +1,1 @@
+LightningPHP is free for redistribution with the [GNU GPL V3.0 license](http://choosealicense.com/licenses/).

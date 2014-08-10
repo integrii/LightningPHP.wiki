@@ -1,7 +1,22 @@
 # Example Application
 LightningPHP is as simple as OOP PHP gets.  At it's core, just a single index.php file.  It loads fastest that way.  Take a look at the below example application.
 
+```
+html/
+  |-index.php
+  |---models
+  |  \-exampleModel.php
+  |---views
+  |  \-main.php
+  |---controllers
+  |  \-main.php
+  |---configs
+  |  \-example.php
+  |---libraries
+     \-exampleLibrary.php
 
+
+```
 ## An Example Config
 ```
 $config['testConfigItem'] = "testConfigSetting";
@@ -17,7 +32,7 @@ class main extends LightningPHP {
 		// $args now has a string with arg1 in it
 
 		// Load a configuration file
-		$this->loadConfig('main');
+		$this->loadConfig('example');
 		$testConfigItem = $this->getConfig('testConfigItem');
 		// $testConfigItem now has the content: "testConfigSetting"
 
@@ -37,7 +52,7 @@ class main extends LightningPHP {
 ```
 class exampleModel extends LightningPHP {
 	function testContent() {
-		// Load an example libraryl
+		// Load an example library
 		$this->loadLibrary('exampleLibrary');
 
 		// Load text from example library

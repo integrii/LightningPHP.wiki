@@ -1,0 +1,71 @@
+# Command List
+LightningPHP has only the core commands you need for OOP MVC out of the box.
+
+
+## MVC Loading
+###loadModel
+*Loads a model file.*
+
+```
+$this->loadModel('myModel',$arguments);
+```
+
+This loads a model from the ``models/myModel.php`` file into the main object at ``$this->myModel``.  An optional $arguments array can be passed which will be loaded with the model when it is created.
+###loadView
+*Loads a view file.*
+```
+$content['string1'];
+$content['string2'];
+$this->loadView('',$content);
+```
+
+This loads a view with the optionally specified hashmap.  Any PHP variables in the loaded view will be parsed into the values of the hashmap passed.  Output will be sent to the browser as soon as this happens.
+###loadController
+*Loads a controller file.*
+
+```
+$this->loadController('myController',$arguments);
+```
+
+This loads a controller from the ``controller/myController.php`` file into the main object at ``$this->myController``.
+###loadLibrary
+*Loads a library file.*
+
+```
+($this->loadLibrary('myLibrary',$arguments);
+```
+
+This loads a library from the libraries/myLibrary.php file into the main object at ``$this->myLibrary``.
+
+###loadConfig
+*Loads a configuration file from disk.*
+
+```
+$this->loadConfig('myConfig');
+```
+
+This loads a configuration file from the config/myConfig.php file into the main configuration hashmap.  Values that try to redefine the same hashmap key will overwrite each other.
+
+
+###getConfig
+*Fetches a configuration value from the configuration hashmap.*
+
+```
+$myOption = $this->getConfig('myOption');
+```
+
+The ``$config['myOption']`` value will be returned and set to ``$myOption`` int the example above.
+
+
+###loadArgs
+*Load arguments from a URL: (myapp.com/controller/function/arg1/arg2/arg3)*
+
+```
+$args = $this->loadArgs();
+```
+
+The function code will return an array containing ``'arg1,'arg2','arg3'`` and set it to $args.  The following code will return a string set to `arg1`.
+
+```
+$this->loadArgs(1);
+```

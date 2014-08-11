@@ -5,15 +5,15 @@ LightningPHP is as simple as OOP PHP gets.  At it's core, just a single index.ph
 html/
   |-index.php
   |---models/
-  |  \-exampleModel.php
+  |  `-exampleModel.php
   |---views/
-  |  \-main.php
+  |  `-main.php
   |---controllers/
-  |  \-main.php
+  |  `-main.php
   |---configs/
-  |  \-example.php
+  |  `-example.php
   |---libraries/
-     \-exampleLibrary.php
+     `-exampleLibrary.php
 
 
 ```

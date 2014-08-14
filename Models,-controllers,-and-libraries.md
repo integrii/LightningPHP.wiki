@@ -1,5 +1,5 @@
 ### Getting started
-Writing your own models, controllers, and libraries is easy!  There are only a few things you need to know.
+Writing your own models, controllers, and libraries is easy!  Libraries are different than controllers and models because they contain third party classes you wish to use in your application.
 
 ### Create the file
 Create a file for the model, view or controller you want in the appropriate matching folder.  Name the file the same thing as your model, view or controller class you will be creating.  For example, the 'main' controller class must be a file located at controllers/main.php.

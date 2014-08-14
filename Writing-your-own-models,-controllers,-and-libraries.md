@@ -1,6 +1,10 @@
 ### Getting started
 Writing your own models, controllers, and libraries is easy!  There are only a few things you need to know.
 
+### Create the file
+Create a file for the model, view or controller you want in the appropriate matching folder.  Name the file the same thing as your model, view or controller class you will be creating.  For example, the 'main' controller class must be a file located at controllers/main.php.
+
+
 ### Secure from external execution
 To ensure that your code is not ran without first being executed under the LightningPHP index.php, it is best to add the following line to the top of every php file in your application.
 ```

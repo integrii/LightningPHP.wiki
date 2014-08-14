@@ -12,7 +12,7 @@ To ensure that your code is not ran without first being executed under the Light
 ```
 
 ### Extend LightningPHP
-When creating your class, be sure to properly extend LightningPHP.  An example class is shown below.  All models, views and controllers should extend LightningPHP.
+When creating your class, be sure to properly extend LightningPHP.  An example class is shown below.  All models, views and controllers should extend LightningPHP.  Libraries do not have to extend LightningPHP, but they will be unable to load models or configs within them until they do.
 ```
 class testing extends LightningPHP {
     public function __construct(){

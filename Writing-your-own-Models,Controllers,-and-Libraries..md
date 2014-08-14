@@ -1,0 +1,28 @@
+### Getting started
+Writing your own models, controllers, and libraries is easy!  There are only a few things you need to know.
+
+### Secure from external execution
+To ensure that your code is not ran without first being executed under the LightningPHP index.php, it is best to add the following line to the top of every php file in your application.
+```
+<?php if(!defined('INDEX')){exit;}                                                       
+```
+
+### Extend LightningPHP
+When creating your class, be sure to properly extend LightningPHP.  An example class is shown below.  All models, views and controllers should extend LightningPHP.
+```
+class testing extends LightningPHP {
+    public function __construct(){
+    }
+}                                            
+```
+
+### Use a main method for controllers
+By default, LightningPHP looks for the main function in all controller classes that are loaded and executes them.  If no controller is found in the request URL, the 'main' controller is loaded and the 'main' method within it is called.  This means your controller classes should always contain a 'main' method like shown below.
+```
+class main extends LightningPHP {
+    public function __construct(){
+    }
+    public function main() {
+    }
+}                                            
+```

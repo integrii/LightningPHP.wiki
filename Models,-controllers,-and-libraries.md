@@ -1,4 +1,4 @@
-### Getting started
+### Creating your own Models, Controllers or Library files
 Writing your own models, controllers, and libraries is easy!  Libraries are different than controllers and models because they contain third party classes you wish to use in your application.
 
 ### Create the file

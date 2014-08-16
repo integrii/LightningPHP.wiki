@@ -10,14 +10,9 @@ Because LightningPHP tries to not take the kitchen sink approach to framework de
 ## Example Integrations
 
 ### Session Library (sirkris/phpSession)
-- Clone sirkris/phpSession into a file on your computer.
+- Download sirkris/phpSession into html/libraries/session/
 - Rename the session.class.php file to just session.php
-- Place the file in your libraries folder
-- Edit the class of the file to extend LightningPHP:
-```
-class Session extends LightningPHP
-```
-- Load the library using ``$this->loadModel('session')``
+- Load the library using ``$this->loadLibrary('session')``
 - Use the library like so:
 ```
 $this->session->start();
@@ -26,19 +21,16 @@ $var = $this->session->get('var');
 ```
 
 ### MySQL Library (a1phanumeric/PHP-MySQL-Class)
-A good first library to setup would be something to help with MySQL access.  Here is how you would do that. 
+A good first library to setup could be something to help with MySQL access.  Here is how you would do that. 
 
 This library integration involves setting up a config file, changing the class to extend LightningPHP and finally editing the construct class to use our custom credentials instead of the ones passed.
 
-- Download the class.MySQL.php file from [PHP-MySQL-Class by a1phanumeric](https://github.com/a1phanumeric/PHP-MySQL-Class) and save it in your libraries folder with the name ``mysql.php``.
-- Edit the class definition from this:
-``
-class MySQL {
-``
-to this:
-``
+- Download from [PHP-MySQL-Class by a1phanumeric](https://github.com/a1phanumeric/PHP-MySQL-Class) and save it to html/libraries/mysql/
+- Rename the class.MySQL.php file to mysql.php
+- Change the class to extend LightningPHP
+```
 class MySQL extends LightningPHP {
-``
+```
 - Edit the __construct function to connect with our credentials by changing this code below:
 ```
         function __construct($database, $username, $password, $hostname='localhost', $port=3306){
@@ -81,10 +73,9 @@ $this->loadLibrary('mysql');
 ``
 - Then use your library's functions like this
 ``
-$this->mysql->ExecuteSQL('query');
+$this->MySQL->ExecuteSQL('query');
 ``
 Further documentation on the Library is available on its [GitHub site](https://github.com/a1phanumeric/PHP-MySQL-Class).
-
 
 
 

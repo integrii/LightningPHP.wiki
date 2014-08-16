@@ -10,7 +10,7 @@ LightningPHP has only the core commands you need for OOP MVC out of the box.
 $this->loadModel('myModel',$arguments);
 ```
 
-This loads a model from the ``models/myModel.php`` file into the main object at ``$this->myModel``.  An optional $arguments array can be passed which will be loaded with the model when it is created.
+This loads a model from the ``html/models/myModel.php`` file into the main object at ``$this->myModel``.  An optional $arguments array can be passed which will be loaded with the model when it is created.
 ###loadView
 *Loads a view file.*
 ```
@@ -27,7 +27,7 @@ This loads a view with the optionally specified hashmap.  Any PHP variables in t
 $this->loadController('myController',$arguments);
 ```
 
-This loads a controller from the ``controller/myController.php`` file into the main object at ``$this->myController``.
+This loads a controller from the ``html/controller/myController.php`` file into the main object at ``$this->myController``.
 ###loadLibrary
 *Loads a library file.*
 
@@ -44,7 +44,7 @@ This loads the class myLibrary from the ``html/libraries/myLibrary/myLibrary.php
 $this->loadConfig('myConfig');
 ```
 
-This loads a configuration file from the config/myConfig.php file into the main configuration hashmap.  Values that try to redefine the same hashmap key will overwrite each other.
+This loads a configuration file from the html/config/myConfig.php file into the main configuration hashmap.  Values that try to redefine the same hashmap key will overwrite each other.
 
 
 ###getConfig

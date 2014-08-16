@@ -35,7 +35,7 @@ This loads a controller from the ``controller/myController.php`` file into the m
 ($this->loadLibrary('myLibrary',$arguments);
 ```
 
-This loads a library from the libraries/myLibrary.php file into the main object at ``$this->myLibrary``.
+This loads the class myLibrary from the ``html/libraries/myLibrary/myLibrary.php`` file into the main object at ``$this->myLibrary``.
 
 ###loadConfig
 *Loads a configuration file from disk.*

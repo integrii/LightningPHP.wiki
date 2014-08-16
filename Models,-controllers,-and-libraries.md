@@ -30,3 +30,7 @@ class main extends LightningPHP {
     }
 }                                            
 ```
+
+### Use a subdirectory for libraries
+Libraries can contain a lot of files they need relative to their path.  To keep things organized, each library is kept within a folder that matches its name.  A library named testLib would be saved to ``html/libraries/testLib/testLib.php`` and would contain a class inside named ``testLib``.
+

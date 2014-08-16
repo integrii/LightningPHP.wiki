@@ -12,8 +12,9 @@ html/
   |  `-main.php
   |---configs/
   |  `-example.php
-  |---libraries/
-     `-exampleLibrary.php
+  `---libraries/
+     `---exampleLibrary/
+        `-exampleLibrary.php
 
 
 ```

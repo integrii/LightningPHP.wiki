@@ -17,7 +17,7 @@ Some of the base recommended libraries/classes from github are below.
 - Ensure that ``html/libraries/example/example.php`` exists.
 - Ensure that the main class is named 'example'.
 - Load the library in your application using ``$this->loadLibrary('example')``
-- Use the library in your application with ``$this->example->doStuff('parameter');
+- Use the library in your application with ``$this->example->doStuff('parameter')``
 
 ### Session Library (sirkris/phpSession)
 - Download sirkris/phpSession into html/libraries/session/

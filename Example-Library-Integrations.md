@@ -14,7 +14,8 @@ Some of the base recommended libraries/classes from github are below.
 
 ### Generic Example
 - Download library files into ``html/libraries/example/``
-- Rename the ensure that ``html/libraries/example/example.php`` exists.
+- Ensure that ``html/libraries/example/example.php`` exists.
+- Ensure that the main class is named 'example'.
 - Load the library in your application using ``$this->loadLibrary('example')``
 - Use the library in your application with ``$this->example->doStuff('parameter');
 

@@ -14,7 +14,7 @@ Create a .php file in the configs directory named something descriptive.  For ex
 Once your configuration file is loaded with ``$this->loadConfig()``, fetch a configuration option using ``$this->getConfig('optionName')``.
 ```
 $this->loadConfig('mysql')
-#hostname = $this->getConfig('mysql-hostname');
+$hostname = $this->getConfig('mysql-hostname');
 ```
 
 ### Writing configs

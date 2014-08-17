@@ -1,4 +1,3 @@
-# Command List
 LightningPHP has only the core commands you need for OOP MVC out of the box.
 
 

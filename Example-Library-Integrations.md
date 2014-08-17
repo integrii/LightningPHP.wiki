@@ -1,7 +1,13 @@
 ## Overview
 
+### Getting started
+Find a pure class that you like on github and want to use in your application.  Make sure the class name does not conflict with any models, controllers or other libraries you already use in your application.
+
+### Installation
+Just copy the php class and everything it includes into a folder named the same thing as your class your libraries folder.  Make sure the class php file is named the same thing as the class to be loaded inside.  For example, if you wanted to install a class named testing, you would need a file located at ``html/libraries/testing/testing.php`` that has a class inside named ``testing``.  By putting each library in its own folder, we keep things organized and make sure all required files are kept together and do not conflict.
+
 ### Recommended Libraries
-Because LightningPHP tries to not take the kitchen sink approach to framework design, you will need to use the many publicly available PHP classes on the web.  Some of the base recommended ones are below.
+Some of the base recommended libraries/classes from github are below.
 
 - Session Data: [phpSession](https://github.com/sirkris/phpSession)
 - MySQL Integration: [PHP-MySQL-Class](https://github.com/a1phanumeric/PHP-MySQL-Class)
@@ -31,7 +37,7 @@ This library integration involves setting up a config file, changing the class t
 ```
 class MySQL extends LightningPHP {
 ```
-- Edit the __construct function to connect with our credentials by changing this code below:
+- Edit the __construct function to connect with our credentials by changing this code below.  You could alternatively pass in a configuration array to the loadLibrary function, but this saves us from having to do that each time we load the library in our code.
 ```
         function __construct($database, $username, $password, $hostname='localhost', $port=3306){
                 $this->database = $database;
@@ -78,8 +84,12 @@ $this->MySQL->ExecuteSQL('query');
 Further documentation on the Library is available on its [GitHub site](https://github.com/a1phanumeric/PHP-MySQL-Class).
 
 
-
-
-
-
-
+### Library Usage Reminder
+First, load the library into LightningPHP:
+```
+$this->loadLibrary('libraryName');
+```
+Then, use the library functions inside.
+```
+$this->$libraryName->myFunction('param');
+```

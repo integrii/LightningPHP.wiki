@@ -27,7 +27,7 @@ class main extends LightningPHP {
 ```
 
 ### Create the file
-Create a file for the controller you want in the appropriate html/controllers/ folder.  Name the file the same thing as your controller class you will be creating.  For example, the 'main' controller class must be a file located at controllers/main.php.
+Create a file for the controller you want in the appropriate ``html/controllers/`` folder.  Name the file the same thing as your controller class you will be creating.  For example, the 'main' controller class must be a file located at ``controllers/main.php``.
 
 
 ### Secure from external execution

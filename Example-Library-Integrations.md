@@ -12,8 +12,11 @@ Some of the base recommended libraries/classes from github are below.
 - Session Data: [phpSession](https://github.com/sirkris/phpSession)
 - MySQL Integration: [PHP-MySQL-Class](https://github.com/a1phanumeric/PHP-MySQL-Class)
 
-
-## Example Integrations
+### Generic Example
+- Download library files into ``html/libraries/example/``
+- Rename the ensure that ``html/libraries/example/example.php`` exists.
+- Load the library in your application using ``$this->loadLibrary('example')``
+- Use the library in your application with ``$this->example->doStuff('parameter');
 
 ### Session Library (sirkris/phpSession)
 - Download sirkris/phpSession into html/libraries/session/

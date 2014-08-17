@@ -1,3 +1,4 @@
+### Example Controller
 ```
 <?php if(!defined('INDEX')){exit;}
 

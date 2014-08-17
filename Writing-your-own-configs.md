@@ -1,4 +1,4 @@
-### Example config file
+### Example Config
 ```
 <?php
 $config['setting1'] = 'value1';

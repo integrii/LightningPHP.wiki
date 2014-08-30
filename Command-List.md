@@ -10,6 +10,9 @@ $this->loadModel('myModel',$arguments);
 ```
 
 This loads a model from the ``html/models/myModel.php`` file into the main object at ``$this->myModel``.  An optional $arguments array can be passed which will be loaded with the model when it is created.
+
+It is possible to specify a third string as an argument.  If specified, the model loaded will instantiated as the specified name.
+
 ###loadView
 *Loads a view file.*
 ```
@@ -35,6 +38,8 @@ This loads a controller from the ``html/controller/myController.php`` file into 
 ```
 
 This loads the class myLibrary from the ``html/libraries/myLibrary/myLibrary.php`` file into the main object at ``$this->myLibrary``.
+
+It is possible to specify a third string as an argument.  If specified, the library loaded will instantiated as the specified name.
 
 ###loadConfig
 *Loads a configuration file from disk.*

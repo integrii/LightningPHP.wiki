@@ -1,6 +1,8 @@
 ## Overview
 For best performance, it makes sense to use nginx and HHVM.  Nginx supports FastCGI out of the box and HHVM can natively listen for FastCGI Requests.  This requires no third party libraries or even for PHP to be installed on the machine.
 
+## Installation
+You will need to have nginx and HHVM functional on your Linux distribution of choice.  Instructions for installing HHVM are posted [here](http://docs.hhvm.com/manual/en/install.php).
 ## Nginx Config
 The nginx configuration takes care of rewriting requests to pretty URLs as well as the FastCGI request forwarding.  Here is a great first nginx config to get you started.  Be sure to change the fastcgi_param line from /var/www/html to whatever path your application is hosted at. Also remember to update your fastcgi_pass line to whatever port your HHVM instance is running on.  These configs will set it as 9000 but you will need to update it if you prefer something else.
 ```

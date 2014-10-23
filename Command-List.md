@@ -18,7 +18,7 @@ It is possible to specify a third string as an argument.  If specified, the mode
 ```
 $content['string1'];
 $content['string2'];
-$this->loadView('',$content);
+$this->loadView('myView',$content);
 ```
 
 This loads a view with the optionally specified hashmap.  Any PHP variables in the loaded view will be parsed into the values of the hashmap passed.  Output will be sent to the browser as soon as this happens.

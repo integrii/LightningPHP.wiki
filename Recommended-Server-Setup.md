@@ -22,7 +22,7 @@ The nginx configuration takes care of rewriting requests to pretty URLs as well 
 ```
 
 ## HHVM Config
-Then after [installing HHVM](https://github.com/facebook/hhvm/wiki/Prebuilt%20Packages%20for%20HHVM) from the HHVM GitHub page, you may want to use a config like the following.  This assumes the directory /var/log/hhvm exists and is writable by whatever use HHVM is running as.  Additionally, you may want to disable access (and maybe error) logging before putting this into high speed production scenarios.
+Then after [installing HHVM](https://github.com/facebook/hhvm/wiki/Prebuilt%20Packages%20for%20HHVM) from the HHVM GitHub page, you may want to use a config like the following.  This assumes the directory /var/log/hhvm exists and is writable by whatever user HHVM is running as.  Additionally, you may want to disable access (and maybe error) logging before putting this into high speed production scenarios.
 ```
 Server {
    Type=fastcgi

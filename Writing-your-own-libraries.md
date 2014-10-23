@@ -2,7 +2,7 @@
 ```
 <?php if(!defined('INDEX')){exit;}
 
-class exampleLibrary extends LightningPHP {
+class exampleLibrary {
 
     function loadText() {
 

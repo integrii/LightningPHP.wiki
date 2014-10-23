@@ -16,6 +16,3 @@ Once your configuration file is loaded with ``$this->loadConfig()``, fetch a con
 $this->loadConfig('mysql')
 $hostname = $this->getConfig('mysql-hostname');
 ```
-
-### Writing configs
-Create a .php config file in the config directory and populate it with your configuration options.

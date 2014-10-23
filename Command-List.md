@@ -9,7 +9,7 @@ LightningPHP has only the core commands you need for OOP MVC out of the box.
 $this->loadModel('myModel',$arguments);
 ```
 
-This loads a model from the ``html/models/myModel.php`` file into the main object at ``$this->myModel``.  An optional $arguments array can be passed which will be loaded with the model when it is created.
+This loads a model from the ``html/models/myModel.php`` file into the main object at ``$this->myModel``.  An optional $arguments array can be passed which will be loaded with the model when it is created.  The array is passed to the __construct function as arguments.
 
 It is possible to specify a third string as an argument.  If specified, the model loaded will instantiated as the specified name.
 

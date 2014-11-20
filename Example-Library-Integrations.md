@@ -24,7 +24,7 @@ Some of the base recommended libraries/classes from github are below.
 - Rename the session.class.php file to just session.php
 - Load the library using ``$this->loadLibrary('session')``
 - Use the library like so:
-```
+```php
 $this->session->start();
 $this->session->set('var','val');
 $var = $this->session->get('var');
@@ -38,11 +38,11 @@ This library integration involves setting up a config file, changing the class t
 - Download from [PHP-MySQL-Class by a1phanumeric](https://github.com/a1phanumeric/PHP-MySQL-Class) and save it to html/libraries/mysql/
 - Rename the class.MySQL.php file to mysql.php
 - Change the class to extend LightningPHP
-```
+```php
 class MySQL extends LightningPHP {
 ```
 - Edit the __construct function to connect with our credentials by changing this code below.  You could alternatively pass in a configuration array to the loadLibrary function, but this saves us from having to do that each time we load the library in our code.
-```
+```php
         function __construct($database, $username, $password, $hostname='localhost', $port=3306){
                 $this->database = $database;
                 $this->username = $username;
@@ -53,7 +53,7 @@ class MySQL extends LightningPHP {
         }
 ```
 to this:
-```
+```php
         function __construct(){
                 // Load our mysql config file
                 $this->loadConfig('mysql');
@@ -69,7 +69,7 @@ to this:
         }
 ```
 - Create a database config with your connection parameters at config/mysql.php
-```
+```php
 $config['sqlDatabase'] = 'myDBName';
 $config['sqlUsername'] = 'myDBUser';
 $config['sqlPassword'] = 'mySQLPass';
@@ -78,11 +78,11 @@ $config['sqlPort'] = 3306;
 
 ```
 - When you are ready to use this library, load it like this:
-``
+``php
 $this->loadLibrary('mysql');
 ``
 - Then use your library's functions like this
-``
+``php
 $this->MySQL->ExecuteSQL('query');
 ``
 Further documentation on the Library is available on its [GitHub site](https://github.com/a1phanumeric/PHP-MySQL-Class).
@@ -90,10 +90,10 @@ Further documentation on the Library is available on its [GitHub site](https://g
 
 ### Library Usage Reminder
 First, load the library into LightningPHP:
-```
+```php
 $this->loadLibrary('libraryName');
 ```
 Then, use the library functions inside.
-```
+```php
 $this->$libraryName->myFunction('param');
 ```

@@ -19,11 +19,11 @@ html/
 
 ```
 ## An Example Config
-```
+```php
 $config['testConfigItem'] = "testConfigSetting";
 ```
 ## An Example Controller
-```
+```php
 class main extends LightningPHP {
 	function main() {
 		// Load pretty input arguments (site.com/controller/function/arg1/arg2/arg3
@@ -50,7 +50,7 @@ class main extends LightningPHP {
 }
 ```
 ## An Example Model
-```
+```php
 class exampleModel extends LightningPHP {
 	function testContent() {
 		// Load an example library
@@ -64,13 +64,13 @@ class exampleModel extends LightningPHP {
 }
 ```
 ## An Example View
-```
+```php
 <?php
 echo $text;
 ?>
 ```
 ## An Example Library
-```
+```php
 class exampleLibrary extends LightningPHP {
 	function loadText() {
 		$text = "Welcome to LightningPHP.  To get started, check the README.md file.";

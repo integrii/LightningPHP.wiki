@@ -1,5 +1,5 @@
 ### Example View
-```
+```html
 <html>
 This is a test file.
 This is the testContent variable contents: $testContent
@@ -13,7 +13,7 @@ When variables are passed to your view, they will be broken out into flat variab
 
 ### Loading views
 When you are ready to display output and have an array of variables to feed into your view template, call the view using ``$this->loadView('yourView')``.  Output will be sent to the browser.
-```
+```php
 $content['testContent'];
 $this->loadView('main',$content);
 ```

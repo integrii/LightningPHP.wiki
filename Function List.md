@@ -5,7 +5,7 @@ LightningPHP has only the core commands you need for OOP MVC out of the box.
 ###loadModel
 *Loads a model file.*
 
-```
+```php
 $this->loadModel('myModel',$arguments);
 ```
 
@@ -15,7 +15,7 @@ It is possible to specify a third string as an argument.  If specified, the mode
 
 ###loadView
 *Loads a view file.*
-```
+```php
 $content['string1'];
 $content['string2'];
 $this->loadView('myView',$content);
@@ -25,7 +25,7 @@ This loads a view with the optionally specified hashmap.  Any PHP variables in t
 ###loadController
 *Loads a controller file.*
 
-```
+```php
 $this->loadController('myController',$arguments);
 ```
 
@@ -33,7 +33,7 @@ This loads a controller from the ``html/controller/myController.php`` file into 
 ###loadLibrary
 *Loads a library file.*
 
-```
+```php
 $this->loadLibrary('myLibrary',$arguments);
 ```
 
@@ -44,7 +44,7 @@ It is possible to specify a third string as an argument.  If specified, the libr
 ###loadConfig
 *Loads a configuration file from disk.*
 
-```
+```php
 $this->loadConfig('myConfig');
 ```
 
@@ -54,7 +54,7 @@ This loads a configuration file from the html/config/myConfig.php file into the 
 ###getConfig
 *Fetches a configuration value from the configuration hashmap.*
 
-```
+```php
 $myOption = $this->getConfig('myOption');
 ```
 
@@ -64,12 +64,12 @@ The ``$config['myOption']`` value will be returned and set to ``$myOption`` int 
 ###loadArgs
 *Load arguments from a URL: (myapp.com/controller/function/arg1/arg2/arg3)*
 
-```
+```php
 $args = $this->loadArgs();
 ```
 
 The function code will return an array containing ``'arg1,'arg2','arg3'`` and set it to $args.  The following code will return a string set to `arg1`.
 
-```
+```php
 $this->loadArgs(1);
 ```

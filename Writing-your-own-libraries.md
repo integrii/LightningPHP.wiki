@@ -1,5 +1,5 @@
 ### Example Library
-```
+```php
 <?php if(!defined('INDEX')){exit;}
 
 class exampleLibrary {
@@ -23,7 +23,7 @@ Create a file for the library you want in the appropriate ``html/libraries/yourL
 
 ### Secure from external execution
 To ensure that your code is not ran without first being executed under the LightningPHP index.php, it is best to add the following line to the top of every php file in your application.  INDEX is defined inside LightningPHP, therefore this file will not run without being called from LightningPHP.
-```
+```php
 <?php if(!defined('INDEX')){exit;}                                                       
 ```
 

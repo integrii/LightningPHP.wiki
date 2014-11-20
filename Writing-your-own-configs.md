@@ -1,5 +1,5 @@
 ### Example Config
-```
+```php
 <?php
 $config['setting1'] = 'value1';
 $config['setting2'] = 'value2';
@@ -12,7 +12,7 @@ Create a .php file in the configs directory named something descriptive.  For ex
 
 ### Fetching configuration options
 Once your configuration file is loaded with ``$this->loadConfig()``, fetch a configuration option using ``$this->getConfig('optionName')``.
-```
+```php
 $this->loadConfig('mysql')
 $hostname = $this->getConfig('mysql-hostname');
 ```

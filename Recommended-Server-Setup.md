@@ -77,7 +77,7 @@ Log {
 
 You can also set Apache to use pretty URLs.  You'll need to do two things:
 
-- Edit your ``/etc/httpd/conf/httpd.conf`` file and change AllowOverride to ``All`` from ``None``.
+- Edit your ``/etc/httpd/conf/httpd.conf`` file and change AllowOverride to ``All`` from ``None``.  Restart httpd: ``/etc/init.d/httpd restart``.
 - Add the following .htaccess file to your webroot:
 
 ```

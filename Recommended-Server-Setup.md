@@ -71,3 +71,20 @@ Log {
   }
 }
 ```
+
+
+## Apache Config
+
+You can also set Apache to use pretty URLs.  You'll need to do two things:
+
+- Edit your ``/etc/httpd/conf/httpd.conf`` file and change AllowOverride to ``All`` from ``None``.
+- Add the following .htaccess file to your webroot:
+
+```
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [L]
+# These directories will be allowed direct access:
+#RewriteCond %{REQUEST_URI} !^/(css|js|img)/
+```

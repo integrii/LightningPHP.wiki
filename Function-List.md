@@ -34,10 +34,10 @@ This loads a controller from the ``html/controller/myController.php`` file into 
 *Loads a library file.*
 
 ```php
-$this->loadLibrary('myLibrary',$arguments);
+$this->loadLibrary('myLibrary',$arguments,$className);
 ```
 
-This loads the class myLibrary from the ``html/libraries/myLibrary/myLibrary.php`` file into the main object at ``$this->myLibrary``.
+This loads the class myLibrary from the ``html/libraries/myLibrary/myLibrary.php`` file into the main object at ``$this->myLibrary`` or ``$this->$className`` if specified..
 
 It is possible to specify a third string as an argument.  If specified, the library loaded will instantiated as the specified name.
 

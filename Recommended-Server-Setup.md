@@ -6,19 +6,25 @@ You will need to have nginx and HHVM functional on your Linux distribution of ch
 ## Nginx Config
 The nginx configuration takes care of rewriting requests to pretty URLs as well as the FastCGI request forwarding.  Here is a great first nginx config to get you started.  Be sure to change the fastcgi_param line from /var/www/html to whatever path your application is hosted at. Also remember to update your fastcgi_pass line to whatever port your HHVM instance is running on.  These configs will set it as 9000 but you will need to update it if you prefer something else.
 ```
-      # Rewrite requests to pretty URLs
+ server {
+  root /var/www/html;
+  index index.php;
+
+   # Rewrite requests to pretty URLs
     location / {
         index  index.php index.html index.htm;
         try_files $uri $uri/ /index.php?/$request_uri;
     }
- 
+
    # Rewrites requests for page locations to proper MVC requests
     location ~ \.php$ {
+        try_files $uri =404;
         include /etc/nginx/fastcgi_params;
         fastcgi_pass  127.0.0.1:9000;
         fastcgi_index index.php;
         fastcgi_param  SCRIPT_FILENAME /var/www/html$fastcgi_script_name;
     }
+}
 ```
 
 ## HHVM Config

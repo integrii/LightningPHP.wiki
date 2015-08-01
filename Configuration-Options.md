@@ -1,5 +1,3 @@
-## LightningPHP Configuration
-
 Configuration which effects the functionality of LightningPHP or other GLOBALs settings should be added directly into the top section of index.php.
 
 ### Options
